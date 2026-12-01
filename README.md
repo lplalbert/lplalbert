@@ -77,6 +77,12 @@
 
 ---
 
+## 📝 技术博客
+
+- [一次"黑屏重启"的硬核排查：从系统日志到 GPU 限功耗](https://lplalbert.github.io/posts/gpu-power-off-debug.html) — 用事件日志、HWiNFO 传感器与 OCCT 压测定位 GPU 电流尖峰，软件限功耗零成本解决（2026-12-01）
+
+---
+
 <div align="center">
 
 *结论必须带证据引用，失败必须可定位、可复现。*
